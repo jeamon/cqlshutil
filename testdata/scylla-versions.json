@@ -1,0 +1,55 @@
+{
+    "data": {
+        "scyllaVersions": [
+            {
+                "id": 5,
+                "version": "2018.1.7",
+                "name": "Scylla Enterprise",
+                "description": "Scylla Enterprise 2018.1.7",
+                "newCluster": "DISABLED"
+            },
+            {
+                "id": 209,
+                "version": "2025.1.0",
+                "name": "Scylla Enterprise",
+                "description": "Scylla Enterprise 2025.1.0",
+                "newCluster": "DISABLED"
+            },
+            {
+                "id": 212,
+                "version": "2025.1.1",
+                "name": "Scylla Enterprise",
+                "description": "Scylla Enterprise 2025.1.1",
+                "newCluster": "DISABLED"
+            },
+            {
+                "id": 215,
+                "version": "2025.1.2",
+                "name": "Scylla Enterprise",
+                "description": "Scylla Enterprise 2025.1.2",
+                "newCluster": "DISABLED"
+            },
+            {
+                "id": 226,
+                "version": "2025.1.5",
+                "name": "Scylla Enterprise",
+                "description": "Scylla Enterprise 2025.1.5",
+                "newCluster": "DISABLED"
+            },
+            {
+                "id": 222,
+                "version": "2025.2.0",
+                "name": "Scylla Enterprise",
+                "description": "Scylla Enterprise 2025.2.0",
+                "newCluster": "DISABLED"
+            },
+            {
+                "id": 229,
+                "version": "2025.2.1",
+                "name": "Scylla Enterprise",
+                "description": "Scylla Enterprise 2025.2.1",
+                "newCluster": "ENABLED"
+            }
+        ]
+    }
+}
